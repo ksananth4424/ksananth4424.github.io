@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Ananth K S</title>
-    <link rel="stylesheet" href="stylesheet.css?v=20260604" />
+    <link rel="stylesheet" href="stylesheet.css?v=20261203" />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@600&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
@@ -30,6 +30,7 @@
                 <li><a href="#research">Research</a></li>
                 <li><a href="#honors">Honors</a></li>
                 <li><a href="#teaching">Teaching</a></li>
+                <li><a href="#service">Service</a></li>
                 <li>
                     <button class="color-mode-toggle" aria-label="Toggle color mode" title="Toggle color mode">
                         <div class="sun"></div>
@@ -51,18 +52,20 @@
                 <div class="hero-copy">
                     <h1 class="name">Ananth K S</h1>
                     <p class="lead">
-                        I am a final-year Computer Science undergraduate at the Indian Institute of Technology
-                        Hyderabad (IITH), advised by <a href="https://people.iith.ac.in/vineethnb/">Prof. Vineeth N
-                            Balasubramanian</a> at the Machine Learning and Vision Lab. My research interests lie in continual learning, multimodal learning, and mechanistic
-                        interpretability. More broadly, I am interested in learning systems that can
-                        continuously acquire knowledge while remaining robust, data-efficient, and interpretable.
+                        I am currently a Long-Term Research Intern at Microsoft Research India, where I primarily work with <a
+                            href="https://people.iith.ac.in/vineethnb/">Prof. Vineeth N Balasubramanian</a>. I recently
+                        graduated with a B.Tech in Computer Science from the Indian Institute of Technology Hyderabad
+                        (IITH). My research interests lie in continual learning, multimodal learning, and mechanistic
+                        interpretability. More broadly, I am interested in learning systems that can continuously
+                        acquire knowledge while remaining robust, data-efficient, and interpretable.
                     </p>
 
                     <p class="lead">
                         Previously, I was a Data and Applied Scientist Intern at Microsoft AI and a research intern in
                         the Department of Computer Science and Automation at the Indian Institute of Science (IISc),
                         where I worked with <a href="https://www.csa.iisc.ac.in/%7Eshirish/">Prof. Shirish K
-                            Shevade</a>.
+                            Shevade</a>. During my undergraduate studies, I was also a part of the Machine Learning and
+                        Vision Lab at IITH.
                     </p>
 
                     <p class="hero-links">
@@ -90,7 +93,35 @@
                     <h2>News</h2>
                 </div>
 
-                <ul class="news-list">
+                <ul class="news-list" data-news-visible="6">
+                    <li>
+                        <span class="news-date">Late 2026</span>
+                        <span><a href="#candor">CANDOR</a> accepted to the <strong>EACL 2027 Main
+                                Conference</strong>!</span>
+                    </li>
+                    <li>
+                        <span class="news-date">Fall 2026</span>
+                        <span>Two papers accepted at NeurIPS 2026 workshops: <a href="#refusal">evidence-based
+                                refusal in MLLMs</a> at VLM4RWD and <a href="#nla">faithfulness of natural language
+                                autoencoders</a> at LP4FM.</span>
+                    </li>
+                    <li>
+                        <span class="news-date">Fall 2026</span>
+                        <span>Served as a reviewer for the VLM4RWD Workshop at NeurIPS 2026.</span>
+                    </li>
+                    <li>
+                        <span class="news-date">Fall 2026</span>
+                        <span><a href="#candor">CANDOR</a> accepted at the UncertaiNLP Workshop at EMNLP 2026.</span>
+                    </li>
+                    <li>
+                        <span class="news-date">Summer 2026</span>
+                        <span><a href="#afcil">Annotation-Free Class-Incremental Learning</a> accepted at the CDEL
+                            Workshop at ECCV 2026.</span>
+                    </li>
+                    <li>
+                        <span class="news-date">July 2026</span>
+                        <span>Joined Microsoft Research India as a Long-Term Research Intern.</span>
+                    </li>
                     <li>
                         <span class="news-date">Spring 2026</span>
                         <span>Serving as Teaching Assistant for CS6713: Scalable Algorithms for Data Analysis at
@@ -100,11 +131,6 @@
                         <span class="news-date">2025-26</span>
                         <span>Received the Excellence in Academics Award for achieving the highest CGPA in the CSE
                             department for the academic year 2025-26.</span>
-                    </li>
-                    <li>
-                        <span class="news-date">Nov 2025</span>
-                        <span>Released a preprint on <a href="https://arxiv.org/abs/2511.19344">Annotation-free
-                                Class-Incremental Learning</a>.</span>
                     </li>
                     <li>
                         <span class="news-date">May 2025</span>
@@ -150,6 +176,16 @@
                 <div class="experience-item" style="margin-top: 34px;">
                     <i class="fas fa-flask bullet-icon"></i>
                     <div class="experience-main">
+                        <strong>Long-Term Research Intern</strong>
+                        <div class="experience-subtitle">Microsoft Research, India</div>
+                    </div>
+                    <div class="experience-date">July 2026 - Present</div>
+                </div>
+
+
+                <div class="experience-item">
+                    <i class="fas fa-flask bullet-icon"></i>
+                    <div class="experience-main">
                         <strong>Researcher | Machine Learning and Vision Lab, IIT Hyderabad</strong>
                         <div class="experience-subtitle">Supervisor: <a
                                 href="https://people.iith.ac.in/vineethnb/">Prof. Vineeth N Balasubramanian</a></div>
@@ -182,7 +218,149 @@
                     <h2>Research</h2>
                 </div>
 
-                <div class="research-card" style="margin-top: 26px;">
+                <p class="contribution-note research-legend">* denotes equal contribution</p>
+
+                <div class="research-card" id="cost-of-conversation">
+                    <div class="research-card-image">
+                        <img src="images/cost_of_conversation.png"
+                            alt="Single-turn versus multi-turn delivery of the same video question across 18 models"
+                            class="research-media" />
+                    </div>
+                    <div class="research-card-content">
+                        <a href="https://arxiv.org/abs/2611.36473" target="_blank"><span class="papertitle">The Cost of
+                                Conversation: How Self-Generated History Impairs Video Understanding</span></a>
+                        <br />
+                        <strong>Ananth K S</strong>,
+                        Yadynesh D Sonale,
+                        Anuj Lalla,
+                        <a href="https://people.iith.ac.in/vineethnb/">Vineeth N Balasubramanian</a>
+                        <br />
+                        <em>Under review at CVPR 2027</em>
+                        <br />
+                        <button class="arxiv-button"
+                            onclick="window.open('https://arxiv.org/abs/2611.36473','_blank')">link</button>
+                        <details class="research-details">
+                            <summary class="abstract-toggle">description <i class="fas fa-chevron-down"></i></summary>
+                            <div class="research-abstract">
+                                <p>
+                                    We study how video-language models behave in multi-turn conversations and find
+                                    that conditioning on their own earlier replies substantially degrades video
+                                    understanding compared with answering the same question in isolation. We
+                                    analyze this failure across a large-scale benchmark and many models, and propose
+                                    simple mitigations that restore accuracy.
+                                </p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="research-card" id="candor">
+                    <div class="research-card-image">
+                        <img src="images/candor.png" alt="Overview of the CANDOR knowledge boundary benchmark"
+                            class="research-media" />
+                    </div>
+                    <div class="research-card-content">
+                        <a href="https://openreview.net/forum?id=vbXE4XBD72" target="_blank"><span class="papertitle">CANDOR:
+                                Calibrated Answering across Knowledge Region-Boundaries</span></a>
+                        <br />
+                        Arya Hariharan<sup>*</sup>,
+                        <strong>Ananth K S</strong><sup>*</sup>
+                        <br />
+                        <em>EACL 2027 (Main Conference)</em>
+                        <br />
+                        <em>UncertaiNLP Workshop @ EMNLP 2026</em>
+                        <br />
+                        <button class="arxiv-button"
+                            onclick="window.open('https://openreview.net/forum?id=vbXE4XBD72','_blank')">link</button>
+                        <button class="arxiv-button"
+                            onclick="window.open('https://github.com/Arya-Hari/CANDOR','_blank')">code</button>
+                        <details class="research-details">
+                            <summary class="abstract-toggle">description <i class="fas fa-chevron-down"></i></summary>
+                            <div class="research-abstract">
+                                <p>
+                                    CANDOR is a benchmark of 6.5K+ questions built from Wikidata and Wikipedia that
+                                    probes how LLMs behave at the boundaries of their parametric knowledge: long-tail
+                                    facts, near-true distractors, mixed grounded/ungrounded facts, and counterfactual
+                                    or non-existent premises. We introduce the Boundary Calibration Score (BCS) and
+                                    evaluate eight LLMs, finding systematic boundary miscalibration that reasoning
+                                    prompts only marginally improve.
+                                </p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="research-card" id="refusal">
+                    <div class="research-card-image">
+                        <img src="images/refusal.png"
+                            alt="Solvability detection, selective answering, and evidence-based refusal in MLLMs"
+                            class="research-media" />
+                    </div>
+                    <div class="research-card-content">
+                        <a href="https://openreview.net/forum?id=WorNfBT7r3" target="_blank"><span
+                                class="papertitle">When Visual Evidence Is Insufficient: How Instructions,
+                                Post-Training, and Internal Activations Shape Refusal in Multimodal Language
+                                Models</span></a>
+                        <br />
+                        <strong>Ananth K S</strong>,
+                        Aveen Dayal,
+                        Gouthaman KV,
+                        Aditya Pola,
+                        <a href="https://people.iith.ac.in/vineethnb/">Vineeth N Balasubramanian</a>
+                        <br />
+                        <em>VLM4RWD Workshop @ NeurIPS 2026</em>
+                        <br />
+                        <button class="arxiv-button"
+                            onclick="window.open('https://openreview.net/forum?id=WorNfBT7r3','_blank')">link</button>
+                        <details class="research-details">
+                            <summary class="abstract-toggle">description <i class="fas fa-chevron-down"></i></summary>
+                            <div class="research-abstract">
+                                <p>
+                                    We study what controls whether a multimodal LLM refuses a question because the
+                                    image lacks the evidence to answer it. Using unanswerable visual questions, we
+                                    compare three levels of control: instruction-level policies, post-training (SFT,
+                                    DPO, ORPO, SimPO), and activation steering, and show that evidence-based refusal
+                                    is shaped jointly by inference-time policy, learned alignment, and internal model
+                                    state.
+                                </p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="research-card" id="nla">
+                    <div class="research-card-image">
+                        <img src="images/nla.png" alt="Six-test battery for natural language autoencoders"
+                            class="research-media" />
+                    </div>
+                    <div class="research-card-content">
+                        <a href="https://openreview.net/forum?id=jsv3lHOa87" target="_blank"><span
+                                class="papertitle">Do Paired Activation Explainers Speak Plain English? Testing
+                                Faithfulness in Natural Language Autoencoders</span></a>
+                        <br />
+                        <strong>Ananth K S</strong><sup>*</sup>,
+                        Arya Hariharan<sup>*</sup>
+                        <br />
+                        <em>LP4FM Workshop @ NeurIPS 2026</em>
+                        <br />
+                        <button class="arxiv-button"
+                            onclick="window.open('https://openreview.net/forum?id=jsv3lHOa87','_blank')">link</button>
+                        <details class="research-details">
+                            <summary class="abstract-toggle">description <i class="fas fa-chevron-down"></i></summary>
+                            <div class="research-abstract">
+                                <p>
+                                    Natural language autoencoders verbalize model activations into text and
+                                    reconstruct them back. We design a six-test battery to check whether these
+                                    explanations are faithful, plain English. Content faithfulness partially holds,
+                                    but semantic invariance fails, and independent readers recover only a fraction of
+                                    what the paired decoder extracts, suggesting a private dialect.
+                                </p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="research-card" id="afcil">
                     <div class="research-card-image">
                         <img src="images/methodology.png"
                             alt="Method overview for annotation-free class-incremental learning"
@@ -197,7 +375,7 @@
                         <strong>Ananth K S</strong><sup>*</sup>,
                         <a href="https://people.iith.ac.in/vineethnb/">Vineeth N Balasubramanian</a>
                         <br />
-                        <em>ArXiv 2025</em> <span class="contribution-note">(* equal contribution)</span>
+                        <em>CDEL Workshop @ ECCV 2026</em>
                         <br />
                         <button class="arxiv-button"
                             onclick="window.open('https://arxiv.org/abs/2511.19344','_blank')">link</button>
@@ -262,14 +440,24 @@
                     <h2>Teaching</h2>
                 </div>
 
-                <div class="misc-grid">
-                    <div class="misc-card">
-                        <ul>
-                            <li>Teaching Assistant, CS6713: Scalable Algorithms for Data Analysis, Spring 2026, IITH
-                            </li>
-                        </ul>
-                    </div>
+                <ul class="honors-list">
+                    <li>
+                        <strong>Teaching Assistant</strong>, CS6713: Scalable Algorithms for Data Analysis, IIT
+                        Hyderabad, Spring 2026.
+                    </li>
+                </ul>
+            </section>
+
+            <section id="service" class="section-block">
+                <div class="section-heading">
+                    <h2>Service</h2>
                 </div>
+
+                <ul class="honors-list">
+                    <li>
+                        <strong>Reviewer</strong>, VLM4RWD Workshop, NeurIPS 2026.
+                    </li>
+                </ul>
             </section>
 
             <footer class="site-footer">
@@ -281,7 +469,7 @@
         </main>
     </div>
 
-    <script src="js/scripts.js"></script>
+    <script src="js/scripts.js?v=20261203"></script>
 </body>
 
 </html>

@@ -252,6 +252,14 @@ h2 {
   white-space: nowrap;
 }
 
+.news-list.is-collapsed .news-extra {
+  display: none;
+}
+
+.news-toggle[aria-expanded="true"] i {
+  transform: rotate(180deg);
+}
+
 .honors-list li {
   padding-left: 18px;
   position: relative;
@@ -280,6 +288,15 @@ h2 {
   background-color: #fff;
   border-radius: 12px;
   transition: opacity 0.3s ease;
+}
+
+.research-legend {
+  margin: 20px 16px 0;
+}
+
+section[id],
+.research-card[id] {
+  scroll-margin-top: 70px;
 }
 
 .experience-item {

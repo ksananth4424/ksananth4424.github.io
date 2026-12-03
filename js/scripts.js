@@ -56,6 +56,33 @@
       if (heroPhotoWrap) heroPhotoWrap.style.display = 'none';
     }
   }
+
+  // Collapse older news items behind a "show more" toggle.
+  const newsList = document.querySelector('.news-list[data-news-visible]');
+  if (newsList) {
+    const visibleCount = parseInt(newsList.getAttribute('data-news-visible'), 10) || 6;
+    const extraItems = Array.from(newsList.children).slice(visibleCount);
+    if (extraItems.length) {
+      extraItems.forEach((item) => item.classList.add('news-extra'));
+      newsList.classList.add('is-collapsed');
+
+      const toggle = document.createElement('button');
+      toggle.type = 'button';
+      toggle.className = 'abstract-toggle news-toggle';
+      toggle.setAttribute('aria-expanded', 'false');
+      const setLabel = (expanded) => {
+        toggle.innerHTML = (expanded ? 'show less' : 'show more (' + extraItems.length + ')') +
+          ' <i class="fas fa-chevron-down"></i>';
+      };
+      setLabel(false);
+      toggle.addEventListener('click', () => {
+        const expanded = newsList.classList.toggle('is-collapsed') === false;
+        toggle.setAttribute('aria-expanded', String(expanded));
+        setLabel(expanded);
+      });
+      newsList.insertAdjacentElement('afterend', toggle);
+    }
+  }
 })();
 
 // Simple details toggle animation helper (no external libs)
